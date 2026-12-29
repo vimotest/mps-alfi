@@ -131,6 +131,20 @@ public class ActivitySequencesTest {
         BasicInputOutput.WriteLine("Unmarked!");
       }
     }
+    // test optional boolean as return value
+    Boolean unsetFlag = sequenceHolder.getOptionalFlag();
+    if (Objects.equals(unsetFlag, null)) {
+      BasicInputOutput.WriteLine("flag is unset");
+    } else {
+      BasicInputOutput.WriteLine(Boolean.toString((unsetFlag != null ? unsetFlag : true)));
+    }
+    sequenceHolder.optionalFlag = false;
+    Boolean clearedFlag = sequenceHolder.getOptionalFlag();
+    if (Objects.equals(clearedFlag, null)) {
+      BasicInputOutput.WriteLine("flag is unset");
+    } else {
+      BasicInputOutput.WriteLine(Boolean.toString((clearedFlag != null ? clearedFlag : true)));
+    }
     // test calling operation on optional object
     if (!(Objects.equals(optionalRow, null))) {
       optionalRow.RowOperation();
@@ -140,9 +154,9 @@ public class ActivitySequencesTest {
     sequenceHolder.setNames(Arrays.asList("A", "B"));
     {
       // was a for loop
-      Iterator<String> forLoop_shvzm_ic0a_mainIterator = sequenceHolder.names.iterator();
-      while (forLoop_shvzm_ic0a_mainIterator.hasNext()) {
-        String name = forLoop_shvzm_ic0a_mainIterator.next();
+      Iterator<String> forLoop_shvzm_oc0a_mainIterator = sequenceHolder.names.iterator();
+      while (forLoop_shvzm_oc0a_mainIterator.hasNext()) {
+        String name = forLoop_shvzm_oc0a_mainIterator.next();
 
         BasicInputOutput.WriteLine(name);
       }
@@ -153,8 +167,8 @@ public class ActivitySequencesTest {
     }
 
     // sequence access expression
-    String helperVar_shvzm_kc0a = sequenceHolder.names.get(1 - 1);
-    BasicInputOutput.WriteLine((helperVar_shvzm_kc0a != null ? helperVar_shvzm_kc0a : "null"));
+    String helperVar_shvzm_qc0a = sequenceHolder.names.get(1 - 1);
+    BasicInputOutput.WriteLine((helperVar_shvzm_qc0a != null ? helperVar_shvzm_qc0a : "null"));
     BasicInputOutput.WriteLine(sequenceHolder.names.get(1 - 1));
 
     // optional sequence
@@ -168,9 +182,9 @@ public class ActivitySequencesTest {
     List<String> namesInferred = sequenceHolder.names;
     {
       // was a for loop
-      Iterator<String> forLoop_shvzm_xc0a_mainIterator = namesInferred.iterator();
-      while (forLoop_shvzm_xc0a_mainIterator.hasNext()) {
-        String name = forLoop_shvzm_xc0a_mainIterator.next();
+      Iterator<String> forLoop_shvzm_dd0a_mainIterator = namesInferred.iterator();
+      while (forLoop_shvzm_dd0a_mainIterator.hasNext()) {
+        String name = forLoop_shvzm_dd0a_mainIterator.next();
 
         BasicInputOutput.WriteLine(name);
       }

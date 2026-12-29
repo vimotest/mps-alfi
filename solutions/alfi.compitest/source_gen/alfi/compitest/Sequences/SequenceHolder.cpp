@@ -13,6 +13,10 @@ namespace Sequences
     std::optional<std::shared_ptr<SeqRow>> helperVar_ekeyye_a0e0_0 = alf::library::primitivebehaviors::CollectionFunctions::at(this->rows, rowIndex - 1);
     helperVar_ekeyye_a0e0_0.value()->marked = true;
   }
+  std::optional<bool> SequenceHolder::getOptionalFlag()
+  {
+    return this->optionalFlag;
+  }
   void SequenceHolder::setNames(std::vector<std::string> names)
   {
     this->names = names;

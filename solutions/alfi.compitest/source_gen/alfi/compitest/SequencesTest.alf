@@ -142,6 +142,30 @@ activity SequencesTest (  ) {
 
   } 
 
+// test optional boolean as return value
+
+  let unsetFlag: Boolean = sequenceHolder.getOptionalFlag (  );
+
+  if ( unsetFlag == null ) {
+    WriteLine ( "flag is unset" );
+
+  } else {
+    WriteLine ( BooleanFunctions:: ToString ( unsetFlag ?? true ) );
+
+  } 
+
+  sequenceHolder.optionalFlag = false;
+
+  let clearedFlag: Boolean = sequenceHolder.getOptionalFlag (  );
+
+  if ( clearedFlag == null ) {
+    WriteLine ( "flag is unset" );
+
+  } else {
+    WriteLine ( BooleanFunctions:: ToString ( clearedFlag ?? true ) );
+
+  } 
+
 // test calling operation on optional object
 
   optionalRow.RowOperation (  );

@@ -20,6 +20,13 @@ class SequenceHolder {
   
   public optionalSpecialRow : SeqRow [ 0 .. 1 ]  ;
   
+  public optionalFlag : Boolean [ 0 .. 1 ]  ;
+  
+  public getOptionalFlag (  ) : Boolean [ 0 .. 1 ]  {
+    return this.optionalFlag;
+
+  }
+  
   
   public setNames (   in names: String [ * ]  ) {
     this.names = names;

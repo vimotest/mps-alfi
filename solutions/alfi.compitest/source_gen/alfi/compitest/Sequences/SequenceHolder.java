@@ -16,6 +16,10 @@ public class SequenceHolder {
   }
 
   public SeqRow optionalSpecialRow;
+  public Boolean optionalFlag;
+  public Boolean getOptionalFlag() {
+    return this.optionalFlag;
+  }
 
   public void setNames(List<String> names) {
     this.names = names;

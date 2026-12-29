@@ -27,6 +27,13 @@ namespace Sequences
 
         public Sequences.SeqRow optionalSpecialRow;
 
+        public bool? optionalFlag;
+
+        public virtual bool? getOptionalFlag()
+        {
+            return this.optionalFlag;
+        }
+
         public virtual void setNames(System.Collections.Generic.List<string> names)
         {
             this.names = names;
