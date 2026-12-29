@@ -17,6 +17,8 @@ namespace Sequences
     /// Marks row at rowIndex
     virtual void markAt(int rowIndex);
     std::optional<std::shared_ptr<SeqRow>> optionalSpecialRow;
+    std::optional<bool> optionalFlag;
+    virtual std::optional<bool> getOptionalFlag();
     virtual void setNames(std::vector<std::string> names);
   };
 }

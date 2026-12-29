@@ -258,6 +258,8 @@
       </concept>
       <concept id="2021446509811517476" name="alfi.structure.TypedElementDefinition" flags="ng" index="3xMlr7">
         <property id="4689996843532792211" name="forceOptional" index="2hrSrk" />
+        <property id="2021446509811517479" name="lowerBound" index="3xMlr4" />
+        <property id="2021446509811517481" name="upperBound" index="3xMlra" />
         <child id="6254876434755083966" name="_orderingAndUniqueness" index="hh1p4" />
         <child id="2021446509811779615" name="_multiplicityRange" index="3xLlrW" />
         <child id="2021446509811517477" name="typeName" index="3xMlr6" />
@@ -4836,6 +4838,58 @@
           </node>
         </node>
       </node>
+      <node concept="6lMYc" id="Nhm_dkyl7t" role="PCHHv">
+        <property role="3xMlr4" value="0" />
+        <property role="3xMlra" value="1" />
+        <property role="TrG5h" value="optionalFlag" />
+        <node concept="3xHE8C" id="Nhm_dkyl7u" role="3xMlr6">
+          <node concept="_vnHe" id="Nhm_dkyl7v" role="35HzJw">
+            <ref role="3acloq" to="gkn4:1KdBIfXrfVu" resolve="Boolean" />
+          </node>
+        </node>
+        <node concept="3xMaSd" id="Nhm_dkyl7w" role="3xLlrW">
+          <node concept="32T38h" id="Nhm_dkyl7x" role="3xM54l">
+            <property role="32T38g" value="0" />
+          </node>
+          <node concept="32T38h" id="Nhm_dkyl7y" role="3xM54o">
+            <property role="32T38g" value="1" />
+          </node>
+        </node>
+      </node>
+      <node concept="6nSm6" id="Nhm_dkyl7R" role="PCHHv">
+        <property role="TrG5h" value="getOptionalFlag" />
+        <node concept="PCHzy" id="Nhm_dkyl7T" role="GbAUv">
+          <node concept="32G6VT" id="Nhm_dkyl7U" role="PCHzz">
+            <node concept="32M0$0" id="Nhm_dkyl7V" role="2vFQ1F">
+              <node concept="32Pqhl" id="Nhm_dkyl7W" role="32PqmZ">
+                <node concept="_iR_j" id="Nhm_dkyl7X" role="32Men7" />
+                <node concept="_vnHe" id="Nhm_dkyl7Y" role="32Men1">
+                  <ref role="3acloq" node="Nhm_dkyl7t" resolve="optionalFlag" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xR696" id="Nhm_dkyl7Z" role="NkNyt">
+          <property role="3xR695" value="3Ud70gdvRyt/return" />
+          <property role="3xMlr4" value="0" />
+          <property role="3xMlra" value="1" />
+          <property role="TrG5h" value="__return__" />
+          <node concept="3xHE8C" id="Nhm_dkyl80" role="3xMlr6">
+            <node concept="_vnHe" id="Nhm_dkyl81" role="35HzJw">
+              <ref role="3acloq" to="gkn4:1KdBIfXrfVu" resolve="Boolean" />
+            </node>
+          </node>
+          <node concept="3xMaSd" id="Nhm_dkyl82" role="3xLlrW">
+            <node concept="32T38h" id="Nhm_dkyl83" role="3xM54l">
+              <property role="32T38g" value="0" />
+            </node>
+            <node concept="32T38h" id="Nhm_dkyl84" role="3xM54o">
+              <property role="32T38g" value="1" />
+            </node>
+          </node>
+        </node>
+      </node>
       <node concept="8qQDt" id="5jkMFwCDeOQ" role="PCHHv" />
       <node concept="6nSm6" id="5jkMFwCDf18" role="PCHHv">
         <property role="TrG5h" value="setNames" />
@@ -6273,6 +6327,233 @@
                   </node>
                 </node>
                 <node concept="2_e7m4" id="3mBLEfj5JoI" role="31szGQ" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="PDIRi" id="Nhm_dkyl9k" role="PCHzz">
+          <node concept="1PaTwC" id="Nhm_dkyl9n" role="I4nmN">
+            <node concept="3oM_SD" id="Nhm_dkyl9p" role="1PaTwD">
+              <property role="3oM_SC" value="test" />
+            </node>
+            <node concept="3oM_SD" id="Nhm_dkyl9q" role="1PaTwD">
+              <property role="3oM_SC" value="optional" />
+            </node>
+            <node concept="3oM_SD" id="Nhm_dkyl9r" role="1PaTwD">
+              <property role="3oM_SC" value="boolean" />
+            </node>
+            <node concept="3oM_SD" id="Nhm_dkyl9s" role="1PaTwD">
+              <property role="3oM_SC" value="as" />
+            </node>
+            <node concept="3oM_SD" id="Nhm_dkyl9t" role="1PaTwD">
+              <property role="3oM_SC" value="return" />
+            </node>
+            <node concept="3oM_SD" id="Nhm_dkyl9u" role="1PaTwD">
+              <property role="3oM_SC" value="value" />
+            </node>
+          </node>
+        </node>
+        <node concept="327OUb" id="Nhm_dkyl9v" role="PCHzz">
+          <property role="TrG5h" value="unsetFlag" />
+          <node concept="3xHE8C" id="Nhm_dkyl9w" role="327w9S">
+            <node concept="_vnHe" id="Nhm_dkyl9x" role="35HzJw">
+              <ref role="3acloq" to="gkn4:1KdBIfXrfVu" resolve="Boolean" />
+            </node>
+          </node>
+          <node concept="32Pqhq" id="Nhm_dkyl9y" role="327w9Y">
+            <node concept="32Pqhl" id="Nhm_dkyl9z" role="32OngV">
+              <node concept="_uYbk" id="Nhm_dkyl9$" role="32Men7">
+                <node concept="_vnHb" id="Nhm_dkyl9_" role="_uYbl">
+                  <node concept="_vnHe" id="Nhm_dkyl9A" role="35HzJw">
+                    <ref role="3acloq" node="US4hCmlYXp" resolve="sequenceHolder" />
+                  </node>
+                </node>
+              </node>
+              <node concept="_vnHe" id="Nhm_dkyl9B" role="32Men1">
+                <ref role="3acloq" node="Nhm_dkyl7R" resolve="getOptionalFlag" />
+              </node>
+            </node>
+            <node concept="_vku0" id="Nhm_dkyl9C" role="_uFfl" />
+          </node>
+        </node>
+        <node concept="32prLx" id="Nhm_dkylbg" role="PCHzz">
+          <node concept="32pbwo" id="Nhm_dkylbh" role="32oX99">
+            <node concept="32prLw" id="Nhm_dkylbi" role="32pbwr">
+              <node concept="31uMWx" id="Nhm_dkylbj" role="32prLz">
+                <property role="31uMWw" value="6cBsaQyn5Y8/EqualTo" />
+                <node concept="_uYbk" id="Nhm_dkylbk" role="31szGO">
+                  <node concept="_vnHb" id="Nhm_dkylbl" role="_uYbl">
+                    <node concept="_vnHe" id="Nhm_dkylbm" role="35HzJw">
+                      <ref role="3acloq" node="Nhm_dkyl9v" resolve="unsetFlag" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="2_e7m4" id="Nhm_dkylbn" role="31szGQ" />
+              </node>
+              <node concept="PCHzy" id="Nhm_dkylbo" role="32prLT">
+                <node concept="_jtW9" id="Nhm_dkylbp" role="PCHzz">
+                  <node concept="_uF8j" id="Nhm_dkylbq" role="_jtWe">
+                    <node concept="_vnHb" id="Nhm_dkylbr" role="_uF8g">
+                      <node concept="_vnHe" id="Nhm_dkylbs" role="35HzJw">
+                        <ref role="3acloq" to="gkn4:1KdBIfXrfY_" resolve="WriteLine" />
+                      </node>
+                    </node>
+                    <node concept="_vku0" id="Nhm_dkylbt" role="_uFfl">
+                      <node concept="_iklQ" id="Nhm_dkylbu" role="_vku1">
+                        <property role="_iklR" value="flag is unset" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="PCHzy" id="Nhm_dkylbv" role="32onkV">
+            <node concept="_jtW9" id="Nhm_dkylbw" role="PCHzz">
+              <node concept="_uF8j" id="Nhm_dkylbx" role="_jtWe">
+                <node concept="_vnHb" id="Nhm_dkylby" role="_uF8g">
+                  <node concept="_vnHe" id="Nhm_dkylbz" role="35HzJw">
+                    <ref role="3acloq" to="gkn4:1KdBIfXrfY_" resolve="WriteLine" />
+                  </node>
+                </node>
+                <node concept="_vku0" id="Nhm_dkylb$" role="_uFfl">
+                  <node concept="_uF8j" id="Nhm_dkylb_" role="_vku1">
+                    <node concept="_vnHb" id="Nhm_dkylbA" role="_uF8g">
+                      <node concept="_vnHe" id="Nhm_dkylbB" role="35HzJw">
+                        <ref role="3acloq" to="gkn4:7GHN9f$Q47T" resolve="BooleanFunctions" />
+                      </node>
+                      <node concept="_vnHe" id="Nhm_dkylbC" role="35HzJw">
+                        <ref role="3acloq" to="gkn4:7GHN9f$Q48D" resolve="ToString" />
+                      </node>
+                    </node>
+                    <node concept="_vku0" id="Nhm_dkylbD" role="_uFfl">
+                      <node concept="2Mp9z4" id="Nhm_dkylbE" role="_vku1">
+                        <node concept="_uYbk" id="Nhm_dkylbF" role="31szGO">
+                          <node concept="_vnHb" id="Nhm_dkylbG" role="_uYbl">
+                            <node concept="_vnHe" id="Nhm_dkylbH" role="35HzJw">
+                              <ref role="3acloq" node="Nhm_dkyl9v" resolve="unsetFlag" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="_jtWu" id="Nhm_dkylbI" role="31szGQ">
+                          <property role="_jtWv" value="true" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="_jtW9" id="Nhm_dkyldB" role="PCHzz">
+          <node concept="3122gz" id="Nhm_dkyldC" role="_jtWe">
+            <node concept="3122rM" id="Nhm_dkyldD" role="315$Eb">
+              <node concept="32Pqhl" id="Nhm_dkyldE" role="3122rd">
+                <node concept="_uYbk" id="Nhm_dkyldF" role="32Men7">
+                  <node concept="_vnHb" id="Nhm_dkyldG" role="_uYbl">
+                    <node concept="_vnHe" id="Nhm_dkyldH" role="35HzJw">
+                      <ref role="3acloq" node="US4hCmlYXp" resolve="sequenceHolder" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="_vnHe" id="Nhm_dkyldI" role="32Men1">
+                  <ref role="3acloq" node="Nhm_dkyl7t" resolve="optionalFlag" />
+                </node>
+              </node>
+            </node>
+            <node concept="_jtWu" id="Nhm_dkyldJ" role="315$E5" />
+          </node>
+        </node>
+        <node concept="327OUb" id="Nhm_dkyleJ" role="PCHzz">
+          <property role="TrG5h" value="clearedFlag" />
+          <node concept="3xHE8C" id="Nhm_dkyleK" role="327w9S">
+            <node concept="_vnHe" id="Nhm_dkyleL" role="35HzJw">
+              <ref role="3acloq" to="gkn4:1KdBIfXrfVu" resolve="Boolean" />
+            </node>
+          </node>
+          <node concept="32Pqhq" id="Nhm_dkyleM" role="327w9Y">
+            <node concept="32Pqhl" id="Nhm_dkyleN" role="32OngV">
+              <node concept="_uYbk" id="Nhm_dkyleO" role="32Men7">
+                <node concept="_vnHb" id="Nhm_dkyleP" role="_uYbl">
+                  <node concept="_vnHe" id="Nhm_dkyleQ" role="35HzJw">
+                    <ref role="3acloq" node="US4hCmlYXp" resolve="sequenceHolder" />
+                  </node>
+                </node>
+              </node>
+              <node concept="_vnHe" id="Nhm_dkyleR" role="32Men1">
+                <ref role="3acloq" node="Nhm_dkyl7R" resolve="getOptionalFlag" />
+              </node>
+            </node>
+            <node concept="_vku0" id="Nhm_dkyleS" role="_uFfl" />
+          </node>
+        </node>
+        <node concept="32prLx" id="Nhm_dkylgw" role="PCHzz">
+          <node concept="32pbwo" id="Nhm_dkylgx" role="32oX99">
+            <node concept="32prLw" id="Nhm_dkylgy" role="32pbwr">
+              <node concept="31uMWx" id="Nhm_dkylgz" role="32prLz">
+                <property role="31uMWw" value="6cBsaQyn5Y8/EqualTo" />
+                <node concept="_uYbk" id="Nhm_dkylg$" role="31szGO">
+                  <node concept="_vnHb" id="Nhm_dkylg_" role="_uYbl">
+                    <node concept="_vnHe" id="Nhm_dkylgA" role="35HzJw">
+                      <ref role="3acloq" node="Nhm_dkyleJ" resolve="clearedFlag" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="2_e7m4" id="Nhm_dkylgB" role="31szGQ" />
+              </node>
+              <node concept="PCHzy" id="Nhm_dkylgC" role="32prLT">
+                <node concept="_jtW9" id="Nhm_dkylgD" role="PCHzz">
+                  <node concept="_uF8j" id="Nhm_dkylgE" role="_jtWe">
+                    <node concept="_vnHb" id="Nhm_dkylgF" role="_uF8g">
+                      <node concept="_vnHe" id="Nhm_dkylgG" role="35HzJw">
+                        <ref role="3acloq" to="gkn4:1KdBIfXrfY_" resolve="WriteLine" />
+                      </node>
+                    </node>
+                    <node concept="_vku0" id="Nhm_dkylgH" role="_uFfl">
+                      <node concept="_iklQ" id="Nhm_dkylgI" role="_vku1">
+                        <property role="_iklR" value="flag is unset" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="PCHzy" id="Nhm_dkylgJ" role="32onkV">
+            <node concept="_jtW9" id="Nhm_dkylgK" role="PCHzz">
+              <node concept="_uF8j" id="Nhm_dkylgL" role="_jtWe">
+                <node concept="_vnHb" id="Nhm_dkylgM" role="_uF8g">
+                  <node concept="_vnHe" id="Nhm_dkylgN" role="35HzJw">
+                    <ref role="3acloq" to="gkn4:1KdBIfXrfY_" resolve="WriteLine" />
+                  </node>
+                </node>
+                <node concept="_vku0" id="Nhm_dkylgO" role="_uFfl">
+                  <node concept="_uF8j" id="Nhm_dkylgP" role="_vku1">
+                    <node concept="_vnHb" id="Nhm_dkylgQ" role="_uF8g">
+                      <node concept="_vnHe" id="Nhm_dkylgR" role="35HzJw">
+                        <ref role="3acloq" to="gkn4:7GHN9f$Q47T" resolve="BooleanFunctions" />
+                      </node>
+                      <node concept="_vnHe" id="Nhm_dkylgS" role="35HzJw">
+                        <ref role="3acloq" to="gkn4:7GHN9f$Q48D" resolve="ToString" />
+                      </node>
+                    </node>
+                    <node concept="_vku0" id="Nhm_dkylgT" role="_uFfl">
+                      <node concept="2Mp9z4" id="Nhm_dkylgU" role="_vku1">
+                        <node concept="_uYbk" id="Nhm_dkylgV" role="31szGO">
+                          <node concept="_vnHb" id="Nhm_dkylgW" role="_uYbl">
+                            <node concept="_vnHe" id="Nhm_dkylgX" role="35HzJw">
+                              <ref role="3acloq" node="Nhm_dkyleJ" resolve="clearedFlag" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="_jtWu" id="Nhm_dkylgY" role="31szGQ">
+                          <property role="_jtWv" value="true" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
               </node>
             </node>
           </node>

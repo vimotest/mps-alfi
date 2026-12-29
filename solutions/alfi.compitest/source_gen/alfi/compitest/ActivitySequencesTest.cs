@@ -123,6 +123,26 @@ public class ActivitySequencesTest
             }
         }
 
+        // test optional boolean as return value
+        bool? unsetFlag = sequenceHolder.getOptionalFlag();
+        if (unsetFlag == null)
+        {
+            BasicInputOutput.WriteLine("flag is unset");
+        }
+        else
+        {
+            BasicInputOutput.WriteLine(BooleanFunctions.ToString(unsetFlag ?? true));
+        }
+        sequenceHolder.optionalFlag = false;
+        bool? clearedFlag = sequenceHolder.getOptionalFlag();
+        if (clearedFlag == null)
+        {
+            BasicInputOutput.WriteLine("flag is unset");
+        }
+        else
+        {
+            BasicInputOutput.WriteLine(BooleanFunctions.ToString(clearedFlag ?? true));
+        }
         // test calling operation on optional object
         if (optionalRow != null)
         {
@@ -142,8 +162,8 @@ public class ActivitySequencesTest
         }
 
         // sequence access expression
-        string helperVar_shvzm_kc0a_1 = sequenceHolder.names.At(0);
-        BasicInputOutput.WriteLine(helperVar_shvzm_kc0a_1 ?? "null");
+        string helperVar_shvzm_qc0a_1 = sequenceHolder.names.At(0);
+        BasicInputOutput.WriteLine(helperVar_shvzm_qc0a_1 ?? "null");
         BasicInputOutput.WriteLine(sequenceHolder.names[0]);
 
         // optional sequence

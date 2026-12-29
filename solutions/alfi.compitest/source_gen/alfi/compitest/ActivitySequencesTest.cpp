@@ -125,6 +125,26 @@ void SequencesTest()
     }
   }
 
+  // test optional boolean as return value
+  std::optional<bool> unsetFlag = sequenceHolder->getOptionalFlag();
+  if (!unsetFlag.has_value())
+  {
+    alf::library::BasicInputOutput::WriteLine(std::string("flag is unset"));
+  }
+  else
+  {
+    alf::library::BasicInputOutput::WriteLine(alf::library::primitivebehaviors::BooleanFunctions::ToString(unsetFlag.value_or(true)));
+  }
+  sequenceHolder->optionalFlag = false;
+  std::optional<bool> clearedFlag = sequenceHolder->getOptionalFlag();
+  if (!clearedFlag.has_value())
+  {
+    alf::library::BasicInputOutput::WriteLine(std::string("flag is unset"));
+  }
+  else
+  {
+    alf::library::BasicInputOutput::WriteLine(alf::library::primitivebehaviors::BooleanFunctions::ToString(clearedFlag.value_or(true)));
+  }
   // test calling operation on optional object
   if (optionalRow.has_value())
   {
@@ -144,8 +164,8 @@ void SequencesTest()
   }
 
   // sequence access expression
-  std::optional<std::string> helperVar_shvzm_kc0a_0 = alf::library::primitivebehaviors::CollectionFunctions::at(sequenceHolder->names, 0);
-  alf::library::BasicInputOutput::WriteLine(helperVar_shvzm_kc0a_0.value_or(std::string("null")));
+  std::optional<std::string> helperVar_shvzm_qc0a_0 = alf::library::primitivebehaviors::CollectionFunctions::at(sequenceHolder->names, 0);
+  alf::library::BasicInputOutput::WriteLine(helperVar_shvzm_qc0a_0.value_or(std::string("null")));
   alf::library::BasicInputOutput::WriteLine(sequenceHolder->names.at(0));
 
   // optional sequence
